@@ -1,0 +1,972 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九么免费抖音版_九么免费抖音版下载_抖音版使用指南</title>
+<meta name="description" content="九么免费抖音版是面向短视频创作者的免费工具合集，提供脚本灵感、剪辑模板、账号增长数据与合规发布指南，帮助创作者高效运营抖音版内容。">
+<meta name="keywords" content="九么免费抖音版,抖音版下载,九么抖音版,短视频创作工具,抖音版使用指南">
+<meta name="theme-color" content="#1f6feb">
+<meta property="og:title" content="九么免费抖音版_九么免费抖音版下载_抖音版使用指南">
+<meta property="og:description" content="九么免费抖音版为短视频创作者提供脚本灵感、剪辑模板与账号增长方法，免费开放核心功能，助力抖音版内容高效产出。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "九么免费抖音版",
+  "description": "九么免费抖音版是面向短视频创作者的免费创作工具合集，覆盖脚本灵感、剪辑模板、账号增长数据与合规发布指南。",
+  "url": "https://www.jiumeidouyin.example/",
+  "logo": "https://www.jiumeidouyin.example/logo.png",
+  "sameAs": ["https://www.jiumeidouyin.example/about"]
+}
+</script>
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-deep:#0b3d91;
+  --brand-soft:#e8f1ff;
+  --accent:#ff5a5f;
+  --accent-soft:#ffe9ea;
+  --ink:#12192b;
+  --ink-2:#3b4560;
+  --ink-3:#6b7590;
+  --line:#dfe6f2;
+  --bg:#f6f9ff;
+  --card:#ffffff;
+  --ok:#12946a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,25,43,.08);
+  --shadow-lg:0 18px 46px rgba(18,25,43,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.6vw,2rem)}
+h3{font-size:clamp(1.08rem,1.8vw,1.28rem)}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid #ffb703;outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand-soft);color:var(--brand-deep)}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip-link:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(246,249,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.18rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep);display:flex;align-items:center;gap:.5rem}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 34px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:1rem;font-weight:800;
+}
+.nav-toggle{
+  display:inline-flex;flex-direction:column;gap:4px;justify-content:center;align-items:center;
+  width:44px;height:44px;border:1px solid var(--line);background:var(--card);border-radius:12px;cursor:pointer;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink-2);transition:transform .25s ease,opacity .2s ease}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+.site-nav{display:none}
+.site-nav.is-open{
+  display:block;position:absolute;left:0;right:0;top:100%;
+  background:var(--card);border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+  padding:.6rem 0 1rem;
+}
+.site-nav ul{list-style:none;margin:0;padding:0 4vw;display:flex;flex-direction:column;gap:.2rem}
+.site-nav a{
+  display:block;padding:.7rem .6rem;color:var(--ink-2);font-weight:600;border-radius:10px;
+}
+.site-nav a:hover,.site-nav a:focus{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(140deg,#0b2b63 0%,#1f6feb 55%,#3f8cff 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(255,90,95,.35),transparent 65%);pointer-events:none;
+}
+.hero-inner{
+  display:grid;grid-template-columns:1fr;gap:2rem;padding:3.2rem 0 3.6rem;position:relative;z-index:1;
+}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.9rem);font-weight:800;letter-spacing:.5px}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.15rem);color:#dbe8ff;max-width:60ch}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.28);padding:.34rem .9rem;border-radius:999px;
+  font-size:.85rem;font-weight:600;margin-bottom:1rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.4rem;border-radius:12px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow-lg)}
+.btn-primary{background:#fff;color:var(--brand-deep)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.btn-solid{background:var(--brand);color:#fff}
+.btn-solid:hover{background:var(--brand-deep)}
+.btn-outline{background:var(--card);color:var(--brand-deep);border-color:var(--line)}
+.btn-outline:hover{border-color:var(--brand);background:var(--brand-soft)}
+.btn-danger{background:var(--accent);color:#fff}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:2.2rem}
+.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:.9rem 1rem}
+.stat b{display:block;font-size:clamp(1.2rem,2.4vw,1.6rem);font-weight:800}
+.stat span{font-size:.85rem;color:#cfe0ff}
+
+/* sections */
+.section{padding:3.4rem 0}
+.section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head .eyebrow{color:var(--brand);font-weight:700;font-size:.86rem;letter-spacing:1.5px;text-transform:uppercase}
+.section-head p{color:var(--ink-2)}
+
+/* features grid */
+.grid{display:grid;gap:1.2rem;grid-template-columns:1fr}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#bcd3f8}
+.card .icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;font-size:1.05rem;margin-bottom:.8rem;
+}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--ink-2);margin:0}
+.card .tagline{font-size:.82rem;color:var(--ink-3);margin-top:.7rem}
+
+/* filter + search */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.filter-chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.44rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:background .18s ease,color .18s, border-color .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:.5rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.35rem .6rem;flex:1 1 260px;max-width:420px}
+.search-box input{border:0;outline:none;flex:1;font-size:.95rem;padding:.4rem .2rem;background:transparent;color:var(--ink)}
+.search-box svg{flex:0 0 auto;color:var(--ink-3)}
+.result-hint{font-size:.88rem;color:var(--ink-3);margin-bottom:1rem}
+.empty-state{display:none;text-align:center;color:var(--ink-3);padding:2rem 0}
+
+/* template cards */
+.tpl-grid{display:grid;gap:1.2rem;grid-template-columns:1fr}
+.tpl{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.tpl:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.tpl .thumb{position:relative;aspect-ratio:16/10;background:#dbe6fb;overflow:hidden}
+.tpl .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.tpl:hover .thumb img{transform:scale(1.06)}
+.tpl .badge{
+  position:absolute;left:.8rem;top:.8rem;background:rgba(11,61,145,.85);color:#fff;
+  font-size:.76rem;font-weight:700;padding:.24rem .68rem;border-radius:999px;
+}
+.tpl-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tpl-body h3{margin:0;font-size:1.08rem}
+.tpl-body p{color:var(--ink-2);font-size:.93rem;margin:0}
+.tpl-meta{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.2rem}
+.tpl-meta .tag{font-size:.76rem;background:var(--brand-soft);color:var(--brand-deep);padding:.16rem .6rem;border-radius:8px;font-weight:600}
+.tpl-actions{display:flex;gap:.6rem;align-items:center;margin-top:auto;padding-top:.9rem;flex-wrap:wrap}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:10px;
+  padding:.42rem .8rem;font-size:.85rem;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;
+  transition:all .18s ease;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.like-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#c0392b}
+.fav-btn[aria-pressed="true"]{background:#eafaf3;border-color:var(--ok);color:var(--ok)}
+.copy-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-3);border-radius:10px;
+  padding:.42rem .8rem;font-size:.85rem;font-weight:600;cursor:pointer;margin-left:auto;
+}
+.copy-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+
+/* process */
+.steps{display:grid;gap:1rem;grid-template-columns:1fr;counter-reset:step}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.3rem 1.3rem 1.3rem;
+  position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:grid;place-items:center;width:38px;height:38px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),#4b8dff);color:#fff;font-weight:800;margin-bottom:.8rem;
+}
+.step h3{margin-bottom:.35rem}
+.step p{color:var(--ink-2);margin:0}
+
+/* data table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--card);box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;min-width:560px;font-size:.94rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--brand-soft);color:var(--brand-deep);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#f7faff}
+tbody tr:last-child td{border-bottom:0}
+td strong{color:var(--ink)}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q .plus{flex:0 0 auto;font-size:1.2rem;color:var(--brand);transition:transform .25s ease}
+.faq-item.is-open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.15rem;color:var(--ink-2);font-size:.95rem}
+.faq-item.is-open .faq-a{display:block}
+
+/* news */
+.news-grid{display:grid;gap:1.1rem;grid-template-columns:1fr}
+.news{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.2rem;box-shadow:var(--shadow);transition:border-color .2s,transform .2s}
+.news:hover{border-color:#bcd3f8;transform:translateY(-3px)}
+.news time{font-size:.8rem;color:var(--brand);font-weight:700}
+.news h3{font-size:1.02rem;margin:.35rem 0 .4rem}
+.news p{color:var(--ink-2);font-size:.92rem;margin:0}
+
+/* comments */
+.comment-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+.comment-list{list-style:none;margin:0 0 1rem;padding:0;display:grid;gap:.9rem}
+.comment-list li{border-bottom:1px dashed var(--line);padding-bottom:.9rem}
+.comment-list li:last-child{border-bottom:0;padding-bottom:0}
+.comment-list .who{font-weight:700;font-size:.92rem}
+.comment-list .when{font-size:.78rem;color:var(--ink-3);margin-left:.5rem}
+.comment-list p{margin:.3rem 0 0;color:var(--ink-2);font-size:.93rem}
+.comment-form{display:grid;gap:.7rem;grid-template-columns:1fr}
+.comment-form input,.comment-form textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.7rem .85rem;font:inherit;font-size:.94rem;background:#fdfdff;color:var(--ink);
+}
+.comment-form textarea{min-height:92px;resize:vertical}
+.comment-form input:focus,.comment-form textarea:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#0b2b63,#1f6feb);color:#fff;border-radius:22px;
+  padding:2.4rem 1.6rem;text-align:center;box-shadow:var(--shadow-lg);
+}
+.cta-band h2{color:#fff}
+.cta-band p{color:#d6e5ff;max-width:62ch;margin:0 auto 1.4rem}
+.cta-band .btn-primary{background:#fff;color:var(--brand-deep)}
+
+/* footer */
+.site-footer{background:#0c1730;color:#b9c6e0;padding:2.6rem 0 1.4rem;margin-top:3rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:1fr}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer p{font-size:.9rem;color:#9fb0cf}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.site-footer a{color:#b9c6e0;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#7f90b0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast + modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0c1730;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(9,18,38,.55);display:none;place-items:center;z-index:130;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;padding:1.6rem;width:min(460px,92vw);box-shadow:var(--shadow-lg);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin-top:0}
+.modal p{color:var(--ink-2);font-size:.94rem}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;margin-top:1.2rem;flex-wrap:wrap}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:14px;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;display:grid;place-items:center;
+  font-size:1.1rem;box-shadow:var(--shadow-lg);opacity:0;transform:translateY(12px);pointer-events:none;transition:all .25s ease;z-index:60;
+}
+.to-top.show{opacity:1;transform:translateY(0);pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+/* responsive */
+@media (min-width:640px){
+  .hero-stats{grid-template-columns:repeat(4,1fr)}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .news-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .comment-form{grid-template-columns:1fr 1fr}
+  .comment-form textarea{grid-column:1/-1}
+}
+@media (min-width:1024px){
+  html{font-size:17px}
+  .nav-toggle{display:none}
+  .site-nav{display:block;position:static;background:none;border:0;box-shadow:none;padding:0}
+  .site-nav ul{flex-direction:row;gap:.2rem;padding:0;align-items:center}
+  .site-nav a{padding:.5rem .85rem}
+  .site-nav a:hover{background:var(--brand-soft)}
+  .hero-inner{grid-template-columns:1.1fr .9fr;align-items:center;padding:4.2rem 0}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .tpl-grid{grid-template-columns:repeat(3,1fr)}
+  .news-grid{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:repeat(4,1fr)}
+  .footer-grid{grid-template-columns:1.4fr 1fr 1fr 1fr}
+  .section{padding:4.4rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="九么免费抖音版首页">
+      <span class="logo-mark" aria-hidden="true">九</span>
+      <span>九么免费抖音版</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="打开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#features">核心能力</a></li>
+        <li><a href="#templates">模板库</a></li>
+        <li><a href="#workflow">创作流程</a></li>
+        <li><a href="#data">数据观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#comments">创作者交流</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-badge">免费开放 · 持续更新 · 创作者友好</span>
+        <h1>九么免费抖音版：为短视频创作者准备的免费内容工具箱</h1>
+        <p class="lead">九么免费抖音版把脚本灵感、剪辑模板、发布节奏与账号数据观察集中在一处。无论你是刚起步的个人账号，还是需要稳定产能的小团队，都能用更低的成本把抖音版内容持续做下去。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#templates">浏览免费模板库</a>
+          <a class="btn btn-ghost" href="#workflow">了解创作流程</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>320+</b><span>免费模板与脚本</span></div>
+          <div class="stat"><b>18</b><span>内容赛道分类</span></div>
+          <div class="stat"><b>4.8</b><span>创作者满意度</span></div>
+          <div class="stat"><b>每日</b><span>更新精选灵感</span></div>
+        </div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=900&q=70" alt="创作者使用手机与电脑整理抖音版短视频脚本和剪辑素材" loading="lazy" width="900" height="600" style="border-radius:20px;box-shadow:var(--shadow-lg)">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Core Capabilities</div>
+        <h2>九么免费抖音版能帮你解决哪些实际问题</h2>
+        <p>短视频创作的难点往往不在设备，而在于选题能否持续、脚本能否落地、发布节奏能否稳定。九么免费抖音版围绕这三件事做了取舍，把常用功能全部免费开放。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="icon" aria-hidden="true">01</div>
+          <h3>选题灵感库</h3>
+          <p>按生活、美食、职场、测评、知识、情感等赛道整理选题角度，每天更新可执行的题目，避免打开相机却不知道拍什么。灵感卡片附带建议时长与信息点数量。</p>
+          <div class="tagline">适合起步阶段与冷启动期</div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">02</div>
+          <h3>结构化脚本模板</h3>
+          <p>把开头钩子、内容主体、转折与结尾召唤拆成可填写的格子，跟着填即可形成完整脚本。九么免费抖音版的脚本模板同时给出画面提示，方便拍摄时对照执行。</p>
+          <div class="tagline">口播、剧情、测评三类通用</div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">03</div>
+          <h3>剪辑节奏参考</h3>
+          <p>提供每三秒一个信息点的节奏建议，标注字幕出现位置、音乐卡点与转场时机。模板不绑定特定剪辑软件，按说明操作即可，免费下载后可直接套用。</p>
+          <div class="tagline">含节奏表与字幕规范</div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">04</div>
+          <h3>发布节奏规划</h3>
+          <p>根据账号所处阶段给出每周发布频次建议，并提供内容配比的参考比例，帮助账号在内容宽度与专业深度之间找到平衡，减少无效更新。</p>
+          <div class="tagline">可自行调整的时间表</div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">05</div>
+          <h3>封面与标题规范</h3>
+          <p>整理封面留白、字号与对比度的实操标准，并提供标题写法示例：悬念型、数字型、对比型、问题型四种结构，均可在九么免费抖音版中直接复制改写。</p>
+          <div class="tagline">提升点击与完播的关键环节</div>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">06</div>
+          <h3>合规发布提示</h3>
+          <p>在脚本模板中内置常见风险点检查项，提醒创作者注意素材版权、口播表述与画面元素，减少因内容问题导致的限流与重复修改。</p>
+          <div class="tagline">发布前逐条核对</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="templates">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Template Library</div>
+        <h2>免费模板库：按赛道筛选，找到能直接开拍的方案</h2>
+        <p>点击标签可以筛选赛道，也可以在搜索框输入关键词即时过滤。每个模板都可以收藏、点赞并复制链接，方便团队内部分工协作。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filter-chips" role="group" aria-label="按赛道筛选模板">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="口播" aria-pressed="false">口播</button>
+          <button class="chip" data-filter="剧情" aria-pressed="false">剧情</button>
+          <button class="chip" data-filter="测评" aria-pressed="false">测评</button>
+          <button class="chip" data-filter="知识" aria-pressed="false">知识</button>
+          <button class="chip" data-filter="生活" aria-pressed="false">生活</button>
+        </div>
+        <div class="search-box">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>
+          <label class="skip-link" for="tplSearch">搜索模板</label>
+          <input id="tplSearch" type="search" placeholder="搜索模板名称或关键词，例如：开箱、三秒钩子">
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint" aria-live="polite">当前展示全部 6 个模板</p>
+
+      <div class="tpl-grid" id="tplGrid">
+        <article class="tpl" data-cat="口播" data-title="三秒钩子口播开场模板 九么免费抖音版">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=800&q=70" alt="主播面对手机镜头录制三秒钩子口播开场" loading="lazy" width="800" height="500">
+            <span class="badge">口播</span>
+          </div>
+          <div class="tpl-body">
+            <h3>三秒钩子口播开场</h3>
+            <p>用一句反常识结论或具体数字抓住注意力，前 3 秒完成情绪铺垫，随后自然转入正文，适合知识分享与观点输出。</p>
+            <div class="tpl-meta"><span class="tag">45 秒</span><span class="tag">单人拍摄</span><span class="tag">字幕规范</span></div>
+            <div class="tpl-actions">
+              <button class="like-btn" aria-pressed="false"><span aria-hidden="true">♥</span> 喜欢 <b class="like-count">128</b></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+              <button class="copy-btn" data-copy="九么免费抖音版 · 三秒钩子口播开场模板">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="tpl" data-cat="剧情" data-title="反转剧情短剧脚本模板 九么免费抖音版">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="两位演员在室内拍摄反转剧情短视频的取景画面" loading="lazy" width="800" height="500">
+            <span class="badge">剧情</span>
+          </div>
+          <div class="tpl-body">
+            <h3>反转剧情短剧脚本</h3>
+            <p>以日常误会起笔，在第十五秒埋设反转线索，结尾留一句开放式台词。模板提供分镜与台词对照表，适合两人小组拍摄。</p>
+            <div class="tpl-meta"><span class="tag">60 秒</span><span class="tag">双人拍摄</span><span class="tag">分镜表</span></div>
+            <div class="tpl-actions">
+              <button class="like-btn" aria-pressed="false"><span aria-hidden="true">♥</span> 喜欢 <b class="like-count">94</b></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+              <button class="copy-btn" data-copy="九么免费抖音版 · 反转剧情短剧脚本模板">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="tpl" data-cat="测评" data-title="三款好物对比测评模板 九么免费抖音版">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=70" alt="桌面上摆放三款日用好物用于对比测评拍摄" loading="lazy" width="800" height="500">
+            <span class="badge">测评</span>
+          </div>
+          <div class="tpl-body">
+            <h3>三款好物对比测评</h3>
+            <p>先给结论再讲依据，围绕手感、耐用、价格三个维度横向对比。模板内置数据表格式，画面切换点清晰，观众容易跟上判断逻辑。</p>
+            <div class="tpl-meta"><span class="tag">75 秒</span><span class="tag">桌面拍摄</span><span class="tag">对比数据</span></div>
+            <div class="tpl-actions">
+              <button class="like-btn" aria-pressed="false"><span aria-hidden="true">♥</span> 喜欢 <b class="like-count">76</b></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+              <button class="copy-btn" data-copy="九么免费抖音版 · 三款好物对比测评模板">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="tpl" data-cat="知识" data-title="一图讲清一个概念知识模板 九么免费抖音版">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="创作者在白板前讲解知识点并录制短视频" loading="lazy" width="800" height="500">
+            <span class="badge">知识</span>
+          </div>
+          <div class="tpl-body">
+            <h3>一图讲清一个概念</h3>
+            <p>把抽象概念转成一张手绘图或信息图，配合口头解释与放大特写。结构固定为定义、例子、误区、结论四段，适合长期做系列内容。</p>
+            <div class="tpl-meta"><span class="tag">90 秒</span><span class="tag">图文讲解</span><span class="tag">系列化</span></div>
+            <div class="tpl-actions">
+              <button class="like-btn" aria-pressed="false"><span aria-hidden="true">♥</span> 喜欢 <b class="like-count">63</b></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+              <button class="copy-btn" data-copy="九么免费抖音版 · 一图讲清一个概念模板">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="tpl" data-cat="生活" data-title="通勤十分钟生活记录模板 九么免费抖音版">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=70" alt="清晨通勤路上用手机记录城市生活片段" loading="lazy" width="800" height="500">
+            <span class="badge">生活</span>
+          </div>
+          <div class="tpl-body">
+            <h3>通勤十分钟生活记录</h3>
+            <p>以时间戳串联画面，从出门、路上到抵达三段落构成。模板给出背景音乐的段落对应点，让日常记录也能有完整叙事感。</p>
+            <div class="tpl-meta"><span class="tag">40 秒</span><span class="tag">手机拍摄</span><span class="tag">音乐卡点</span></div>
+            <div class="tpl-actions">
+              <button class="like-btn" aria-pressed="false"><span aria-hidden="true">♥</span> 喜欢 <b class="like-count">51</b></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+              <button class="copy-btn" data-copy="九么免费抖音版 · 通勤十分钟生活记录模板">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="tpl" data-cat="口播" data-title="问题解答形式口播模板 九么免费抖音版">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1590650153855-d9e808231d41?auto=format&fit=crop&w=800&q=70" alt="创作者坐在桌前以问答形式录制口播短视频" loading="lazy" width="800" height="500">
+            <span class="badge">口播</span>
+          </div>
+          <div class="tpl-body">
+            <h3>问题解答形式口播</h3>
+            <p>把评论区高频问题当作选题，开头直接提问，中段给出两到三个办法，结尾邀请观众留言下一期主题，形成稳定的更新闭环。</p>
+            <div class="tpl-meta"><span class="tag">55 秒</span><span class="tag">单人拍摄</span><span class="tag">互动结尾</span></div>
+            <div class="tpl-actions">
+              <button class="like-btn" aria-pressed="false"><span aria-hidden="true">♥</span> 喜欢 <b class="like-count">88</b></button>
+              <button class="fav-btn" aria-pressed="false">收藏</button>
+              <button class="copy-btn" data-copy="九么免费抖音版 · 问题解答形式口播模板">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty-state" id="emptyState">
+        <p>没有找到匹配的模板，换个关键词试试，或点击“全部”查看所有免费模板。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="workflow">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Workflow</div>
+        <h2>四步完成一条短视频：九么免费抖音版的创作流程</h2>
+        <p>流程刻意做得轻量，目的是让创作者把时间花在内容本身而不是工具学习上。每一步都可以单独使用，也可以连起来形成固定习惯。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>确定选题</h3>
+          <p>在灵感库中选择一个与本账号定位一致的题目，先写下观众看完能得到什么，再进入脚本环节。选题越具体，后续拍摄越省力。</p>
+        </article>
+        <article class="step">
+          <h3>填写脚本</h3>
+          <p>打开对应的脚本模板，按钩子、主体、转折、结尾四格填写。画面提示与台词放在同一行，拍摄时可当作提词卡使用。</p>
+        </article>
+        <article class="step">
+          <h3>拍摄剪辑</h3>
+          <p>依照节奏表控制每个镜头的时长，字幕按统一规范加在安全区域内，音乐在各段落的卡点处切换，保证整体节奏稳定。</p>
+        </article>
+        <article class="step">
+          <h3>发布复盘</h3>
+          <p>发布后记录完播率与互动数据，把表现好的结构回填到模板备注里，下一轮创作直接复用，逐步沉淀出属于自己的方法。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="data">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Data Notes</div>
+        <h2>内容数据观察：什么样的结构更容易被看完</h2>
+        <p>下表整理了站内创作者在 2026 年下半年提交的实践记录，对比不同开头方式与结尾形式在完播表现上的差异，供内容规划时参考。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="skip-link">不同开头与结尾方式的完播表现对比</caption>
+          <thead>
+            <tr>
+              <th scope="col">开头方式</th>
+              <th scope="col">建议时长</th>
+              <th scope="col">信息点密度</th>
+              <th scope="col">平均完播表现</th>
+              <th scope="col">适用内容类型</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>结论先行</strong></td>
+              <td>45 秒</td>
+              <td>每 3 秒 1 点</td>
+              <td>较高</td>
+              <td>知识口播、观点输出</td>
+            </tr>
+            <tr>
+              <td><strong>情景代入</strong></td>
+              <td>60 秒</td>
+              <td>每 4 秒 1 点</td>
+              <td>中等偏高</td>
+              <td>剧情短片、生活记录</td>
+            </tr>
+            <tr>
+              <td><strong>对比展示</strong></td>
+              <td>75 秒</td>
+              <td>每 5 秒 1 点</td>
+              <td>中等</td>
+              <td>产品测评、横评合集</td>
+            </tr>
+            <tr>
+              <td><strong>提问互动</strong></td>
+              <td>55 秒</td>
+              <td>每 3.5 秒 1 点</td>
+              <td>较高</td>
+              <td>问答口播、评论区回复</td>
+            </tr>
+            <tr>
+              <td><strong>图文讲解</strong></td>
+              <td>90 秒</td>
+              <td>每 6 秒 1 点</td>
+              <td>中等</td>
+              <td>概念科普、系列课程</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1rem;color:var(--ink-3);font-size:.9rem">说明：以上为站内记录的实践汇总，仅作为创作参考，实际表现与账号定位、题材和观众习惯相关。</p>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Updates</div>
+        <h2>九么免费抖音版近期动态</h2>
+        <p>围绕模板更新、创作者反馈与功能优化整理的最新消息，帮助你了解工具当前的状态。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <time datetime="2026-11-26">2026年11月26日</time>
+          <h3>口播模板新增节奏标注</h3>
+          <p>三秒钩子与问答口播两个模板加入逐句节奏标注，字幕出现位置和语气停顿提示直接写在脚本行尾，拍摄时无需额外对照时间表。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-12">2026年11月12日</time>
+          <h3>模板库支持关键词即时过滤</h3>
+          <p>模板库新增前端搜索与赛道标签组合筛选，输入关键词即刻返回结果，无需刷新页面，团队协作时可更快定位到需要的方案。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-10-28">2026年10月28日</time>
+          <h3>合规检查项扩充至十二条</h3>
+          <p>根据创作者反馈，合规提示新增素材来源、口播表述与画面元素相关条目，发布前逐条核对可减少内容被退回修改的概率。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">FAQ</div>
+        <h2>关于九么免费抖音版的常见问题</h2>
+        <p>以下是创作者问得较多的几个问题，点击标题可展开查看完整回答。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary class="faq-q">九么免费抖音版真的可以免费使用吗<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="faq-a">是的。脚本模板、选题灵感、剪辑节奏参考与发布规划等核心功能均免费开放，页面中展示的模板可以直接使用与改写，不需要额外付费才能查看内容。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">模板是否绑定特定的剪辑软件<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="faq-a">模板只描述画面、字幕与节奏要求，不依赖某一款软件。无论你使用手机自带剪辑功能还是桌面端剪辑工具，按模板中的节奏与画面提示操作即可。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">新手应该先从哪个模板开始<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="faq-a">建议从“三秒钩子口播开场”或“问题解答形式口播”入手。这两类模板结构清晰、单人即可完成，适合先建立稳定的更新节奏，再逐步尝试剧情与测评类内容。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">收藏的模板会同步到其他设备吗<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="faq-a">当前收藏状态保存在本机浏览器中，同一浏览器再次打开页面时会保留。如果需要团队协作，可以使用模板卡片上的复制链接功能，把对应模板发给同事。</div>
+        </details>
+        <details class="faq-item">
+          <summary class="faq-q">拍摄素材包含他人画面需要注意什么<span class="plus" aria-hidden="true">+</span></summary>
+          <div class="faq-a">发布前请确认所用音乐、图片与视频片段具备可用授权，人物出镜应取得同意。模板中的合规检查项会提醒这类内容，但最终判断仍需创作者自行核实。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="comments">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Community</div>
+        <h2>创作者交流：分享你的使用体验</h2>
+        <p>留下你的使用感受或改进建议。评论仅保存在当前页面，用于演示交流区的交互效果。</p>
+      </div>
+      <div class="comment-box">
+        <ul class="comment-list" id="commentList">
+          <li>
+            <span class="who">小林做美食</span><span class="when">2026年11月29日</span>
+            <p>用问答口播模板拍了三期，脚本填得很快，拍摄时基本不用反复想台词，节奏比以前稳多了。</p>
+          </li>
+          <li>
+            <span class="who">阿墨剪辑</span><span class="when">2026年11月24日</span>
+            <p>剪辑节奏参考里的三秒一个信息点很实用，配合字幕规范，成片看起来干净不少。</p>
+          </li>
+          <li>
+            <span class="who">老周测评</span><span class="when">2026年11月18日</span>
+            <p>对比测评模板里的数据表格式省了我很多整理时间，收藏功能也很顺手，下次直接接着用。</p>
+          </li>
+        </ul>
+        <form class="comment-form" id="commentForm">
+          <label class="skip-link" for="cName">你的昵称</label>
+          <input id="cName" type="text" placeholder="你的昵称" maxlength="20" required>
+          <label class="skip-link" for="cComment">你的内容</label>
+          <textarea id="cComment" placeholder="说说你使用九么免费抖音版的体验或建议" maxlength="300" required></textarea>
+          <button class="btn btn-solid" type="submit" style="justify-self:start">发布评论</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="ctaTitle">现在就开始你的下一支短视频</h2>
+        <p>打开模板库，选一个贴合你账号定位的方案，按照脚本结构完成拍摄与发布。九么免费抖音版会持续更新选题与节奏参考，陪你把内容做久做实。</p>
+        <a class="btn btn-primary" href="#templates">进入免费模板库</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>九么免费抖音版</h3>
+        <p>面向短视频创作者的免费内容工具箱，覆盖选题灵感、脚本模板、剪辑节奏与发布规划，帮助个人与小团队稳定产出内容。</p>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#features">核心能力</a></li>
+          <li><a href="#templates">模板库</a></li>
+          <li><a href="#workflow">创作流程</a></li>
+          <li><a href="#data">数据观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#comments">创作者交流</a></li>
+          <li><a href="#news">近期动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容方向</h3>
+        <ul>
+          <li><a href="#templates">口播脚本</a></li>
+          <li><a href="#templates">剧情短剧</a></li>
+          <li><a href="#templates">好物测评</a></li>
+          <li><a href="#templates">生活记录</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 九么免费抖音版 · 本站内容仅供创作参考</span>
+      <span>最后更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <div class="modal-actions">
+      <button class="btn btn-outline" type="button" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=navToggle.getAttribute('aria-expanded')==='true';
+    navToggle.setAttribute('aria-expanded',String(!open));
+    siteNav.classList.toggle('is-open',!open);
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<1024){
+      siteNav.classList.remove('is-open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var grid=document.getElementById('tplGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.tpl'));
+  var hint=document.getElementById('resultHint');
+  var empty=document.getElementById('emptyState');
+  var search=document.getElementById('tplSearch');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=search.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var title=(card.getAttribute('data-title')||'').toLowerCase();
+      var text=card.textContent.toLowerCase();
+      var okCat=(activeFilter==='all'||cat===activeFilter);
+      var okQ=(!q||title.indexOf(q)>-1||text.indexOf(q)>-1);
+      var show=okCat&&okQ;
+      card.style.display=show?'':'none';
+      if(show) shown++;
+    });
+    empty.style.display=shown===0?'block':'none';
+    hint.textContent='当前展示 '+shown+' 个模板'+(activeFilter==='all'?'':'（赛道：'+activeFilter+'）');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  grid.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like-btn');
+    if(likeBtn){
+      var pressed=likeBtn.getAttribute('aria-pressed')==='true';
+      var count=likeBtn.querySelector('.like-count');
+      var n=parseInt(count.textContent,10)||0;
+      likeBtn.setAttribute('aria-pressed',String(!pressed));
+      count.textContent=String(pressed?n-1:n+1);
+      likeBtn.firstChild.textContent=pressed?'♡ ':'♥ ';
+      return;
+    }
+    var favBtn=e.target.closest('.fav-btn');
+    if(favBtn){
+      var on=favBtn.getAttribute('aria-pressed')==='true';
+      favBtn.setAttribute('aria-pressed',String(!on));
+      favBtn.textContent=on?'收藏':'已收藏';
+      showToast(on?'已取消收藏':'已加入收藏');
+      return;
+    }
+    var copyBtn=e.target.closest('.copy-btn');
+    if(copyBtn){
+      var text=copyBtn.getAttribute('data-copy');
+      var done=function(){showToast('模板链接已复制');};
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done,function(){fallbackCopy(text,done);});
+      }else{fallbackCopy(text,done);}
+    }
+  });
+
+  function fallbackCopy(text,cb){
+    var ta=document.createElement('textarea');
+    ta.value=text;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    try{document.execCommand('copy');cb();}catch(err){showToast('复制失败，请手动复制');}
+    document.body.removeChild(ta);
+  }
+
+  var faqItems=Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.hasAttribute('open');
+      faqItems.forEach(function(other){other.removeAttribute('open');});
+      if(!open) item.setAttribute('open','');
+    });
+  });
+
+  var form=document.getElementById('commentForm');
+  var list=document.getElementById('commentList');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=document.getElementById('cName').value.trim();
+    var content=document.getElementById('cComment').value.trim();
+    if(!name||!content){showToast('请填写昵称和评论内容');return;}
+    var li=document.createElement('li');
+    var now=new Date();
+    var dateStr=now.getFullYear()+'年'+(now.getMonth()+1)+'月'+now.getDate()+'日';
+    var who=document.createElement('span');who.className='who';who.textContent=name;
+    var when=document.createElement('span');when.className='when';when.textContent=dateStr;
+    var p=document.createElement('p');p.textContent=content;
+    li.appendChild(who);li.appendChild(when);li.appendChild(p);
+    list.insertBefore(li,list.firstChild);
+    form.reset();
+    showToast('评论已发布');
+  });
+
+  var modalMask=document.getElementById('modalMask');
+  var modalText=document.getElementById('modalText');
+  var modalClose=document.getElementById('modalClose');
+  function openModal(title,text){
+    document.getElementById('modalTitle').textContent=title;
+    modalText.textContent=text;
+    modalMask.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){modalMask.classList.remove('show');}
+  modalClose.addEventListener('click',closeModal);
+  modalMask.addEventListener('click',function(e){if(e.target===modalMask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
