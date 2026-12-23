@@ -1,0 +1,931 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>汇聚全国招标信息_招标公告实时汇总_招投标项目追踪平台</title>
+<meta name="description" content="汇聚全国招标信息服务，实时汇总招标公告、中标结果与拟建项目信息，助力企业高效获取商机。">
+<meta name="keywords" content="汇聚全国招标信息,招标公告,中标结果,招投标,项目追踪,采购信息">
+<meta name="theme-color" content="#123a5e">
+<link rel="canonical" href="https://www.zbxinxi.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "汇聚全国招标信息",
+  "url": "https://www.zbxinxi.example/",
+  "inLanguage": "zh-CN",
+  "description": "汇聚全国招标信息服务，实时汇总招标公告、中标结果与拟建项目信息，助力企业高效获取商机。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "汇聚全国招标信息",
+    "url": "https://www.zbxinxi.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.zbxinxi.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#123a5e;
+  --brand-2:#1f6fb2;
+  --brand-3:#0e9f8f;
+  --accent:#f2a33c;
+  --ink:#1c2b36;
+  --ink-2:#3d5162;
+  --muted:#6d8296;
+  --line:#d7e2ec;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --shadow:0 8px 28px rgba(18,58,94,.10);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.6rem + .35vw,16.5px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:0}
+
+/* ---------- header ---------- */
+.header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:clamp(1.05rem,2.4vw,1.25rem);
+  color:var(--brand);letter-spacing:.5px;white-space:nowrap;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--brand-3));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+.nav{margin-left:auto}
+.nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+.nav a{
+  display:block;padding:.45rem .75rem;border-radius:999px;
+  color:var(--ink-2);font-size:.94rem;font-weight:500;transition:.2s;
+}
+.nav a:hover,.nav a[aria-current="true"]{background:#e8f1f9;color:var(--brand);text-decoration:none}
+.burger{
+  display:none;margin-left:auto;width:44px;height:44px;border:1px solid var(--line);
+  background:#fff;border-radius:12px;cursor:pointer;
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.burger span{display:block;width:20px;height:2px;background:var(--brand);border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(120deg,#0c2b46 0%,#143f66 45%,#1a5f95 100%);
+  padding:clamp(2.6rem,6vw,4.6rem) 0 clamp(2.4rem,5vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60%;height:120%;
+  background:radial-gradient(circle at 30% 30%,rgba(14,159,143,.42),transparent 62%);
+  pointer-events:none;
+}
+.hero_grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.75rem);line-height:1.28;margin:0 0 .9rem;letter-spacing:.5px}
+.hero p.lead{font-size:clamp(.98rem,1.6vw,1.1rem);color:#d8e8f6;margin:0 0 1.5rem;max-width:46ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.5rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:none;cursor:pointer;
+  padding:.72rem 1.35rem;border-radius:999px;font-size:.96rem;font-weight:600;
+  transition:transform .18s,box-shadow .18s,background-color .18s;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#2b1c04;box-shadow:0 6px 18px rgba(242,163,60,.34)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(242,163,60,.42);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);text-decoration:none}
+.hero-facts{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none;padding:0;margin:0}
+.hero-facts strong{display:block;font-size:clamp(1.25rem,2.4vw,1.6rem);color:#ffd591;line-height:1.2}
+.hero-facts span{font-size:.85rem;color:#bdd4e8}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;color:#ffe2b4;letter-spacing:.5px}
+.ticker{list-style:none;margin:0;padding:0;display:grid;gap:.65rem}
+.ticker li{
+  display:flex;gap:.6rem;align-items:flex-start;font-size:.88rem;color:#e6f1fa;
+  padding-bottom:.65rem;border-bottom:.5px dashed rgba(255,255,255,.2);
+}
+.ticker li:last-child{border-bottom:none;padding-bottom:0}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--brand-3);margin-top:.45rem;flex:0 0 auto;box-shadow:0 0 0 3px rgba(14,159,143,.25)}
+
+/* ---------- section shell ---------- */
+.section{padding:clamp(2.4rem,5.5vw,4.2rem) 0}
+.section.alt{background:#fff;border-block:1px solid var(--line)}
+.section-head{max-width:62ch;margin-bottom:1.8rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:1.6px;
+  color:var(--brand-3);background:#e6f7f4;padding:.24rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head h2{font-size:clamp(1.35rem,3vw,1.9rem);margin:0 0 .6rem;line-height:1.35;color:var(--brand)}
+.section-head p{margin:0;color:var(--ink-2)}
+
+/* ---------- cards grid ---------- */
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:0 2px 10px rgba(18,58,94,.05);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;gap:.6rem;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d3eb}
+.card h3{font-size:1.05rem;margin:0;color:var(--brand)}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.icon-badge{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-size:1.15rem;
+  background:linear-gradient(135deg,#e8f2fb,#d9efe9);color:var(--brand);
+}
+
+/* ---------- search & filter ---------- */
+.tools{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.2rem}
+.search-box{flex:1 1 260px;position:relative;display:flex;align-items:center}
+.search-box input{
+  width:100%;padding:.7rem 1rem .7rem 2.5rem;border:1px solid var(--line);border-radius:999px;
+  font-family:inherit;font-size:.95rem;background:#fff;color:var(--ink);transition:.2s;
+}
+.search-box input:focus{border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(31,111,178,.12);outline:none}
+.search-box .mag{position:absolute;left:.95rem;color:var(--muted);font-size:.95rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);cursor:pointer;
+  padding:.4rem .9rem;border-radius:999px;font-size:.85rem;font-family:inherit;transition:.2s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.filter-status{font-size:.86rem;color:var(--muted);margin:0 0 1rem}
+.empty{display:none;padding:2rem;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+.empty.show{display:block}
+
+/* ---------- notice list ---------- */
+.notice-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.notice{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.15rem;
+  display:grid;gap:.35rem;transition:.2s;
+}
+.notice:hover{border-color:#b9d3eb;box-shadow:var(--shadow);transform:translateY(-2px)}
+.notice-top{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;font-size:.8rem}
+.chip{padding:.14rem .6rem;border-radius:999px;font-weight:600;letter-spacing:.3px}
+.chip-region{background:#e8f2fb;color:var(--brand-2)}
+.chip-type{background:#fff2df;color:#9a5b07}
+.chip-status{background:#e6f7f4;color:#0a7a6d}
+.notice h3{font-size:1.02rem;margin:.1rem 0 0;line-height:1.5;color:var(--ink)}
+.notice h3 a{color:var(--brand);}
+.notice h3 a:hover{color:var(--brand-2)}
+.notice-meta{display:flex;flex-wrap:wrap;gap:1rem;font-size:.82rem;color:var(--muted);margin-top:.15rem}
+.notice-actions{display:flex;gap:.5rem;margin-top:.4rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;font-family:inherit;transition:.2s;
+  display:inline-flex;align-items:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.mini-btn.active{background:#e8f2fb;border-color:var(--brand-2);color:var(--brand-2);font-weight:600}
+.mini-btn.liked{background:#fdecec;border-color:#e06a6a;color:#b13434}
+.mini-btn.saved{background:#fff2df;border-color:var(--accent);color:#9a5b07}
+
+/* ---------- steps ---------- */
+.steps{counter-reset:step;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.steps li{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.15rem 1.2rem;counter-increment:step;
+}
+.steps li::before{
+  content:counter(step,decimal-leading-zero);
+  position:absolute;top:-14px;left:1.15rem;background:var(--brand);color:#fff;
+  font-size:.8rem;font-weight:700;padding:.15rem .6rem;border-radius:999px;letter-spacing:1px;
+}
+.steps h3{font-size:1rem;margin:.35rem 0 .45rem;color:var(--brand)}
+.steps p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* ---------- stats strip ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;list-style:none;margin:0;padding:0}
+.stats li{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;text-align:center}
+.stats strong{display:block;font-size:clamp(1.4rem,3vw,1.9rem);color:var(--brand-2);line-height:1.2}
+.stats span{font-size:.86rem;color:var(--muted)}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.7rem}
+details.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+details.faq-item[open]{border-color:#b9d3eb;box-shadow:0 4px 16px rgba(18,58,94,.07)}
+details.faq-item summary{
+  cursor:pointer;padding:.95rem 1.15rem;font-weight:600;color:var(--brand);
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.99rem;
+}
+details.faq-item summary::-webkit-details-marker{display:none}
+details.faq-item summary::after{content:"+";color:var(--brand-3);font-size:1.25rem;font-weight:700;line-height:1}
+details.faq-item[open] summary::after{content:"−"}
+.faq-body{padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.93rem;border-top:1px solid #eef3f8;padding-top:.9rem}
+
+/* ---------- about split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,4vw,3rem);align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split figcaption{font-size:.8rem;color:var(--muted);padding:.6rem .2rem 0}
+.split h3{font-size:1.12rem;color:var(--brand);margin:1.1rem 0 .5rem}
+.split p{color:var(--ink-2);margin:.4rem 0}
+
+/* ---------- CTA ---------- */
+.cta{
+  background:linear-gradient(120deg,#123a5e,#1a5f95 60%,#0e9f8f);color:#fff;
+  border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);display:grid;
+  grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+}
+.cta h2{margin:0 0 .6rem;font-size:clamp(1.3rem,3vw,1.8rem)}
+.cta p{margin:0;color:#d6e7f5}
+.cta form{display:flex;flex-wrap:wrap;gap:.6rem}
+.cta input{
+  flex:1 1 180px;padding:.72rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.14);color:#fff;font-family:inherit;font-size:.94rem;
+}
+.cta input::placeholder{color:#c8dcee}
+.cta input:focus{outline:none;border-color:#ffd591;background:rgba(255,255,255,.22)}
+.form-hint{font-size:.82rem;color:#d6e7f5;flex-basis:100%;margin:.2rem 0 0}
+
+/* ---------- footer ---------- */
+.footer{background:#0c2136;color:#b9cfe2;padding:clamp(2rem,4vw,3rem) 0 1.2rem;margin-top:0}
+.footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.footer a{color:#b9cfe2;font-size:.9rem}
+.footer a:hover{color:#ffd591}
+.footer p{font-size:.9rem;margin:.5rem 0 0;line-height:1.7}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8fa9c1;
+}
+
+/* ---------- toast / modal / back top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 10px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;
+  transition:.28s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(12,33,54,.55);backdrop-filter:blur(3px);
+  display:grid;place-items:center;padding:1rem;opacity:0;pointer-events:none;transition:.25s;z-index:130;
+}
+.modal-backdrop.show{opacity:1;pointer-events:auto}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:520px;width:100%;
+  padding:1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.3);transform:translateY(14px);transition:.25s;
+}
+.modal-backdrop.show .modal{transform:translateY(0)}
+.modal h3{margin:0 0 .5rem;color:var(--brand);font-size:1.15rem}
+.modal p{margin:0 0 .8rem;color:var(--ink-2);font-size:.93rem}
+.modal .close{margin-left:auto;display:block}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;flex-wrap:wrap}
+.modal textarea{
+  width:100%;min-height:96px;border:1px solid var(--line);border-radius:12px;
+  padding:.7rem;font-family:inherit;font-size:.92rem;resize:vertical;
+}
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(18,58,94,.34);opacity:0;pointer-events:none;transition:.25s;z-index:110;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-2)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .hero_grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:flex}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .28s ease;margin-left:0;
+  }
+  .nav.open{max-height:420px}
+  .nav ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.15rem}
+  .nav a{padding:.7rem .8rem;border-radius:10px}
+  .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-facts{gap:1.1rem}
+  .stats{grid-template-columns:1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">招</span>
+      汇聚全国招标信息
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">平台概览</a></li>
+        <li><a href="#notices">招标公告</a></li>
+        <li><a href="#process">信息获取流程</a></li>
+        <li><a href="#coverage">覆盖范围</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#subscribe">订阅提示</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero_grid">
+      <div>
+        <span class="eyebrow">招标信息聚合平台</span>
+        <h1>汇聚全国招标信息，让每一条商机都不被错过</h1>
+        <p class="lead">
+          平台持续汇聚全国招标信息，覆盖工程、货物、服务三大类采购需求，同步整理招标公告、变更答疑与中标结果，
+          帮助投标企业在有限时间内锁定高匹配度项目，减少信息筛选成本。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#notices">查看最新公告</a>
+          <a class="btn btn-ghost" href="#subscribe">获取订阅提示</a>
+        </div>
+        <ul class="hero-facts">
+          <li><strong>32</strong><span>覆盖省级区域</span></li>
+          <li><strong>140+</strong><span>信息源持续采集</span></li>
+          <li><strong>2.1万</strong><span>在跟踪项目</span></li>
+          <li><strong>15分钟</strong><span>高频更新周期</span></li>
+        </ul>
+      </div>
+      <aside class="hero-card" aria-label="实时信息摘要">
+        <h2>今日汇聚动态</h2>
+        <ul class="ticker">
+          <li><span class="dot" aria-hidden="true"></span><span>华东地区某市政道路改造项目发布招标公告，资格条件与业绩要求已同步整理。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span>中部省份污水处理设备采购进入答疑阶段，平台已归档澄清文件要点。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span>西北地区新能源配套工程中标结果公示，中标单位与金额可检索。</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span>华南地区信息化运维服务项目开启资格预审，报名时间提醒已推送。</span></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="overview">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">平台概览</span>
+        <h2>汇聚全国招标信息，做企业招投标的第一道信息入口</h2>
+        <p>
+          招投标市场的机会分散在众多发布渠道中，企业往往需要投入大量人力反复检索。我们把分散的公告统一归集、清洗与结构化，
+          让项目经理在一个入口内完成关键词检索、区域筛选与截止时间核对，把精力留给方案与报价。
+        </p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="icon-badge" aria-hidden="true">◎</span>
+          <h3>多源归集</h3>
+          <p>汇总公开渠道发布的招标公告、资格预审公告、采购公告与竞争性谈判信息，去重后统一呈现，避免重复阅读同一条内容。</p>
+        </article>
+        <article class="card">
+          <span class="icon-badge" aria-hidden="true">⌕</span>
+          <h3>精准检索</h3>
+          <p>支持按关键词、行业类别与地区组合查询，检索结果即时反馈，帮助用户在数千条信息中快速定位与自身资质相符的项目。</p>
+        </article>
+        <article class="card">
+          <span class="icon-badge" aria-hidden="true">⏱</span>
+          <h3>时限提醒</h3>
+          <p>对报名截止、答疑截止与投标截止等关键节点进行标注，让准备材料的节奏更从容，降低因时间错配而错失机会的风险。</p>
+        </article>
+        <article class="card">
+          <span class="icon-badge" aria-hidden="true">▤</span>
+          <h3>结果追踪</h3>
+          <p>在公告之外同步整理中标结果与公示信息，便于企业复盘竞争对手布局、调整报价策略与资质储备方向。</p>
+        </article>
+        <article class="card">
+          <span class="icon-badge" aria-hidden="true">✎</span>
+          <h3>要点提炼</h3>
+          <p>把公告中零散的门槛条件、业绩要求与评分办法整理为可读要点，让业务人员先判断要不要投，再决定是否精读全文。</p>
+        </article>
+        <article class="card">
+          <span class="icon-badge" aria-hidden="true">☑</span>
+          <h3>收藏待办</h3>
+          <p>感兴趣的项目可一键收藏并保留状态，形成个人待跟进清单，配合筛选标签使用，日常例行检查更清晰。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="notices">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">招标公告</span>
+        <h2>最新汇聚的招标信息一览</h2>
+        <p>
+          以下条目为平台近期汇聚的招标信息示例，可按关键词或类别筛选。检索会在输入时即时生效，
+          若当前条件下没有匹配内容，页面会给出明确提示。
+        </p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <span class="mag" aria-hidden="true">🔍</span>
+          <label for="search" style="position:absolute;left:-9999px">检索招标信息</label>
+          <input id="search" type="search" placeholder="输入关键词，如 市政、设备采购、运维服务…" autocomplete="off">
+        </div>
+        <div class="tags" role="group" aria-label="按类别筛选">
+          <button class="tag" data-cat="全部" aria-pressed="true">全部</button>
+          <button class="tag" data-cat="工程" aria-pressed="false">工程</button>
+          <button class="tag" data-cat="货物" aria-pressed="false">货物</button>
+          <button class="tag" data-cat="服务" aria-pressed="false">服务</button>
+        </div>
+      </div>
+      <p class="filter-status" id="status" aria-live="polite">当前显示 6 条招标信息</p>
+
+      <ul class="notice-list" id="noticeList">
+        <li class="notice" data-cat="工程" data-key="市政 道路 改造 华东 施工">
+          <div class="notice-top">
+            <span class="chip chip-region">华东</span>
+            <span class="chip chip-type">工程</span>
+            <span class="chip chip-status">投标进行中</span>
+          </div>
+          <h3><a href="#notices">某市城区市政道路改造工程施工招标公告</a></h3>
+          <p>涉及道路结构层修复、雨污分流改造与交通设施更新，要求具备市政公用工程施工总承包资质并提供近三年同类业绩。</p>
+          <div class="notice-meta">
+            <span>发布于 2026-12-01</span><span>报名截止 2026-12-18</span><span>预算约 1.2 亿元</span>
+          </div>
+          <div class="notice-actions">
+            <button class="mini-btn like" data-count="36">♡ 点赞 <b>36</b></button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </li>
+
+        <li class="notice" data-cat="货物" data-key="污水处理 设备 采购 中部 环保">
+          <div class="notice-top">
+            <span class="chip chip-region">中部</span>
+            <span class="chip chip-type">货物</span>
+            <span class="chip chip-status">答疑阶段</span>
+          </div>
+          <h3><a href="#notices">某县污水处理厂设备更新采购项目招标公告</a></h3>
+          <p>采购内容包含曝气系统、脱水设备与在线监测仪表，要求投标人提供同类设备供货合同及售后响应时限承诺。</p>
+          <div class="notice-meta">
+            <span>发布于 2026-11-29</span><span>答疑截止 2026-12-10</span><span>预算约 3800 万元</span>
+          </div>
+          <div class="notice-actions">
+            <button class="mini-btn like" data-count="24">♡ 点赞 <b>24</b></button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </li>
+
+        <li class="notice" data-cat="工程" data-key="新能源 光伏 配套 西北 中标">
+          <div class="notice-top">
+            <span class="chip chip-region">西北</span>
+            <span class="chip chip-type">工程</span>
+            <span class="chip chip-status">结果公示</span>
+          </div>
+          <h3><a href="#notices">某新能源产业园区配套基础设施工程中标结果公示</a></h3>
+          <p>项目包含园区道路、给排水与电力管沟工程，公示期结束后同步公布中标单位、中标金额与评标排序信息。</p>
+          <div class="notice-meta">
+            <span>公示日期 2026-11-27</span><span>公示期 5 个工作日</span><span>中标金额 8600 万元</span>
+          </div>
+          <div class="notice-actions">
+            <button class="mini-btn like" data-count="18">♡ 点赞 <b>18</b></button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </li>
+
+        <li class="notice" data-cat="服务" data-key="信息化 运维 服务 华南 资格预审">
+          <div class="notice-top">
+            <span class="chip chip-region">华南</span>
+            <span class="chip chip-type">服务</span>
+            <span class="chip chip-status">资格预审</span>
+          </div>
+          <h3><a href="#notices">某单位信息系统运维服务项目资格预审公告</a></h3>
+          <p>服务范围覆盖机房基础设施、网络设备与应用平台日常巡检，要求具备信息安全管理体系认证及驻场服务经验。</p>
+          <div class="notice-meta">
+            <span>发布于 2026-11-26</span><span>预审申请 2026-12-12</span><span>服务期 3 年</span>
+          </div>
+          <div class="notice-actions">
+            <button class="mini-btn like" data-count="41">♡ 点赞 <b>41</b></button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </li>
+
+        <li class="notice" data-cat="货物" data-key="医疗 器械 采购 华北 医院">
+          <div class="notice-top">
+            <span class="chip chip-region">华北</span>
+            <span class="chip chip-type">货物</span>
+            <span class="chip chip-status">投标进行中</span>
+          </div>
+          <h3><a href="#notices">某医院影像设备及配套软件采购项目招标公告</a></h3>
+          <p>采购影像采集主机、后处理工作站与信息对接软件，要求提供医疗器械经营许可及原厂授权证明材料。</p>
+          <div class="notice-meta">
+            <span>发布于 2026-11-25</span><span>投标截止 2026-12-15</span><span>预算约 5200 万元</span>
+          </div>
+          <div class="notice-actions">
+            <button class="mini-btn like" data-count="29">♡ 点赞 <b>29</b></button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </li>
+
+        <li class="notice" data-cat="服务" data-key="物业管理 服务 西南 后勤">
+          <div class="notice-top">
+            <span class="chip chip-region">西南</span>
+            <span class="chip chip-type">服务</span>
+            <span class="chip chip-status">投标进行中</span>
+          </div>
+          <h3><a href="#notices">某公共场馆物业管理与后勤保障服务招标公告</a></h3>
+          <p>服务内容包括秩序维护、保洁绿化与设施设备日常巡检，要求投标人具备同类场馆服务经验并提供人员配置方案。</p>
+          <div class="notice-meta">
+            <span>发布于 2026-11-24</span><span>报名截止 2026-12-09</span><span>服务期 2 年</span>
+          </div>
+          <div class="notice-actions">
+            <button class="mini-btn like" data-count="15">♡ 点赞 <b>15</b></button>
+            <button class="mini-btn save">☆ 收藏</button>
+          </div>
+        </li>
+      </ul>
+
+      <p class="empty" id="empty">当前筛选条件下暂无匹配的招标信息，请更换关键词或切换类别后再试。</p>
+    </div>
+  </section>
+
+  <section class="section" id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">信息获取流程</span>
+        <h2>从检索到投标决策的四步闭环</h2>
+        <p>
+          汇聚全国招标信息的价值不只在“看到”，更在于把公告转化为可执行的跟进动作。以下流程是多数投标团队的日常路径，
+          每一步都可以在平台内完成或留下记录。
+        </p>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>设定关注方向</h3>
+          <p>按主营产品、资质等级与可承接区域设定关键词组合，例如工程类关注施工总承包，货物类关注设备供货与安装。</p>
+        </li>
+        <li>
+          <h3>筛选与初判</h3>
+          <p>利用地区、类别与发布时间筛选，快速判断项目门槛、预算规模与交付周期是否与自身能力匹配。</p>
+        </li>
+        <li>
+          <h3>归档与跟进</h3>
+          <p>对有意向的公告点击收藏并标注节点，形成团队共享的待办清单，避免遗漏报名与答疑等关键时间。</p>
+        </li>
+        <li>
+          <h3>复盘与积累</h3>
+          <p>项目结束后结合中标结果公示进行复盘，记录价格区间与竞争对手特点，为下一轮投标积累判断依据。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section alt" id="coverage">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">覆盖范围</span>
+        <h2>按区域与行业维度组织招标信息</h2>
+        <p>
+          不同地区的采购节奏与行业侧重各有差异。平台按区域与行业两个维度组织内容，方便企业按业务半径展开检索，
+          避免在无关信息上消耗时间。
+        </p>
+      </div>
+
+      <ul class="stats" aria-label="平台数据概览">
+        <li><strong>32</strong><span>省级区域覆盖</span></li>
+        <li><strong>380+</strong><span>地市信息分区</span></li>
+        <li><strong>18</strong><span>行业分类维度</span></li>
+        <li><strong>15分钟</strong><span>平均更新周期</span></li>
+      </ul>
+
+      <div class="split" style="margin-top:2rem">
+        <figure>
+          <img src="https://picsum.photos/seed/zbxinxi-cover/900/560" width="900" height="560"
+               alt="招标信息管理团队在会议室讨论项目筛选与投标进度安排" loading="lazy" decoding="async">
+          <figcaption>按区域与行业交叉筛选，帮助投标团队快速定位可参与项目。</figcaption>
+        </figure>
+        <div>
+          <h3>区域视角：贴近业务半径</h3>
+          <p>
+            华东与华南地区基础设施建设与信息化服务类公告较为密集，中部地区在环保、市政改造领域活跃度较高，
+            西北与西南地区则在新能源配套与公共服务采购方面呈现持续增长。企业可以按分支机构布局选择关注区域，
+            在人员调配与成本核算之间取得平衡。
+          </p>
+          <h3>行业视角：贴合主营能力</h3>
+          <p>
+            工程类公告通常包含资质等级与业绩门槛，货物类公告更强调技术参数与供货周期，服务类公告则侧重人员配置与响应时效。
+            平台在归类时保留这些差异，让不同类型企业在同一入口内各取所需。
+          </p>
+          <h3>时间视角：盯住关键节点</h3>
+          <p>
+            发布日、报名截止、答疑截止与投标截止是四个常见节点。平台在列表页统一展示，便于安排材料编制与内部审批，
+            减少临近截止才匆忙应对的情况。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于招标信息汇聚的常见疑问</h2>
+        <p>以下问题来自企业用户的高频咨询，点击标题即可展开查看说明。</p>
+      </div>
+      <div class="faq">
+        <details class="faq-item" open>
+          <summary>平台的信息更新频率是怎样的？</summary>
+          <div class="faq-body">
+            平台对公开渠道保持高频采集，常规周期约为 15 分钟一次，高频发布时段会进一步提高采集密度。
+            公告内容经过去重与字段整理后展示，因此列表中的条目在形式上保持一致，便于横向比较。
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>如何判断一条招标信息是否值得投入？</summary>
+          <div class="faq-body">
+            建议先看三项：一是资质与业绩门槛是否与自身匹配，二是预算规模与交付周期是否在可承受范围，三是截止时间是否留有足够准备空间。
+            平台将这三类信息放在列表页显著位置，便于快速初判。
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>搜索结果可以按类别和关键词同时筛选吗？</summary>
+          <div class="faq-body">
+            可以。页面顶部的搜索框与类别标签支持组合使用：输入关键词后，再选择工程、货物或服务类别，结果会同时满足两个条件。
+            如果没有匹配条目，页面会给出明确提示，方便更换条件重试。
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>收藏和点赞的状态会保留吗？</summary>
+          <div class="faq-body">
+            在当前页面会话内，收藏与点赞状态会即时切换并显示在按钮上，便于确认操作结果。
+            跨设备同步需要在订阅后使用统一账号，具体以订阅提示中的说明为准。
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>中标结果公示信息有什么参考价值？</summary>
+          <div class="faq-body">
+            结果公示能反映同类项目的价格区间与中标单位分布，对报价策略与资质补充方向有直接参考意义。
+            结合历史数据观察，可以帮助企业减少盲目投标准备。
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="subscribe">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>让招标信息主动找到你</h2>
+          <p>
+            留下关注方向与常用联系方式，我们会按你设定的关键词与区域整理提示信息，
+            帮助你在项目公告发布后的初期阶段就掌握报名节奏。
+          </p>
+        </div>
+        <form id="subscribeForm" novalidate>
+          <label for="kw" style="position:absolute;left:-9999px">关注关键词</label>
+          <input id="kw" name="kw" type="text" placeholder="关注关键词，如 市政工程、设备采购" required>
+          <button class="btn btn-primary" type="submit">提交订阅</button>
+          <p class="form-hint" id="formHint">提交后页面会给出确认提示，本示例仅作前端演示，不会收集真实信息。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>汇聚全国招标信息</h3>
+        <p>
+          专注于招标公告、采购信息与中标结果的归集整理，为企业提供清晰、及时、可检索的招投标信息服务，
+          助力项目团队高效锁定商机。
+        </p>
+      </div>
+      <div>
+        <h3>信息频道</h3>
+        <ul>
+          <li><a href="#notices">最新招标公告</a></li>
+          <li><a href="#coverage">区域覆盖范围</a></li>
+          <li><a href="#process">信息获取流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>行业分类</h3>
+        <ul>
+          <li><a href="#notices">工程施工招标</a></li>
+          <li><a href="#notices">设备货物采购</a></li>
+          <li><a href="#notices">运维服务采购</a></li>
+          <li><a href="#notices">资格预审公告</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li><a href="#subscribe">关键词订阅</a></li>
+          <li><a href="#notices">收藏与待办</a></li>
+          <li><a href="#faq">检索技巧</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 汇聚全国招标信息 · 内容仅供参考，请以原始发布渠道为准</span>
+      <span>信息整理与汇聚 · 招投标资讯服务</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="mini-btn close" id="modalClose" aria-label="关闭对话框">关闭</button>
+    <h3 id="modalTitle">提交订阅</h3>
+    <p id="modalText">已收到你的关注关键词，后续将按该方向整理相关招标信息提示。</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" id="modalOk" type="button">知道了</button>
+    </div>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var searchInput = document.getElementById('search');
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('#noticeList .notice'));
+  var statusEl = document.getElementById('status');
+  var emptyEl = document.getElementById('empty');
+  var currentCat = '全部';
+
+  function filterList(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    items.forEach(function(li){
+      var cat = li.getAttribute('data-cat');
+      var key = (li.getAttribute('data-key') || '').toLowerCase();
+      var text = li.textContent.toLowerCase();
+      var matchCat = (currentCat === '全部') || (cat === currentCat);
+      var matchKw = (!kw) || key.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = matchCat && matchKw;
+      li.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    statusEl.textContent = '当前显示 ' + visible + ' 条招标信息' + (kw ? '（关键词：' + searchInput.value.trim() + '）' : '');
+    emptyEl.classList.toggle('show', visible === 0);
+  }
+
+  searchInput.addEventListener('input', filterList);
+  tags.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tags.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentCat = btn.getAttribute('data-cat');
+      filterList();
+    });
+  });
+
+  /* ---------- 点赞与收藏 ---------- */
+  document.querySelectorAll('.mini-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var num = base + (liked ? 1 : 0);
+      btn.innerHTML = (liked ? '♥ 已赞 ' : '♡ 点赞 ') + '<b>' + num + '</b>';
+    });
+  });
+
+  document.querySelectorAll('.mini-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.classList.toggle('active', saved);
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏清单' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 订阅表单与对话框 ---------- */
+  var modal = document.getElementById('modal');
+  var modalText = document.getElementById('modalText');
+  var form = document.getElementById('subscribeForm');
+  function openModal(title, text){
+    document.getElementById('modalTitle').textContent = title;
+    modalText.textContent = text;
+    modal.classList.add('show');
+  }
+  function closeModal(){ modal.classList.remove('show'); }
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = document.getElementById('kw');
+    var val = kw.value.trim();
+    if(!val){
+      kw.focus();
+      showToast('请先填写关注关键词');
+      return;
+    }
+    openModal('提交订阅', '已收到你关注的「' + val + '」，后续将按该方向整理汇聚全国招标信息的相关提示。');
+    form.reset();
+  });
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* ---------- 回到顶部 ---------- */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var observer = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        navLinks.forEach(function(a){
+          a.setAttribute('aria-current', a.getAttribute('href') === '#' + entry.target.id ? 'true' : 'false');
+        });
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){ observer.observe(s); });
+})();
+</script>
+</body>
+</html>
